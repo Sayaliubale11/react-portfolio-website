@@ -1,0 +1,288 @@
+/* ------------------------------------
+ GLOBAL STYLING – Pastel Theme
+------------------------------------- */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #ffe8f0, #e3f2ff, #fafaff);
+  margin: 0;
+  padding: 0;
+  color: #444;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 15px;
+  color: #8a77ff;
+}
+
+.section-title::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: #c9b6ff;
+  display: block;
+  margin: 8px auto;
+  border-radius: 5px;
+}
+
+.section-desc {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+}
+
+
+/* ------------------------------------
+ NAVBAR – Pastel Glassy Gradient
+------------------------------------- */
+
+.navbar {
+  background: linear-gradient(135deg, #fcecff, #e7f3ff);
+  padding: 12px 0;
+  box-shadow: 0 4px 12px rgba(160, 130, 255, 0.2);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(200, 170, 255, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-logo {
+  font-weight: 700;
+  font-size: 26px;
+  color: #170c5f;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.nav-logo:hover {
+  color: #a28eff;
+}
+
+/* Nav Links Wrapper */
+.nav-links {
+  list-style: none;
+  gap: 25px !important;
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+/* Individual Link Styling */
+.nav-link-item {
+  text-decoration: none;
+  color: #5b5b5b;
+  font-weight: 500;
+  padding: 5px 0;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s ease-in-out;
+  font-size: 16px;
+}
+
+.nav-link-item:hover {
+  color: #8e7aff;
+  border-bottom: 2px solid #c5b8ff;
+}
+
+.nav-link-item.active {
+  color: #6f57ff;
+  font-weight: 600;
+  border-bottom: 2px solid #b7a6ff;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .nav-links {
+    gap: 12px !important;
+  }
+  .nav-logo {
+    font-size: 22px;
+  }
+  .nav-link-item {
+    font-size: 14px;
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+  .nav-links {
+    gap: 10px;
+    font-size: 14px;
+  }
+}
+
+
+
+/* ------------------------------------
+ HOME SECTION – Pastel Hero
+------------------------------------- */
+
+.home-title {
+  font-size: 45px;
+  font-weight: 700;
+  color: #6d53ff;
+}
+
+.highlight {
+  color: #652cbb;
+}
+
+.home-subtitle {
+  font-size: 22px;
+  margin-top: 10px;
+  color: #6c6c6c;
+}
+
+.home-desc {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #6e6e6e;
+}
+
+/* Image animation */
+.home-img {
+  width: 70%;
+  animation: floatImg 3s ease-in-out infinite;
+}
+
+@keyframes floatImg {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+
+
+/* ------------------------------------
+ SKILLS – Pastel Buttons
+------------------------------------- */
+
+.skill-box {
+  background: linear-gradient(135deg, #e7f7ff, #fcefff);
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  padding: 12px;
+  box-shadow: 0 6px 18px rgba(180, 180, 255, 0.25);
+}
+
+.skill-box:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, #d8f3ff, #fddcff);
+  color: #6d53ff;
+}
+
+
+
+/* ------------------------------------
+ PROJECTS – Soft Cards
+------------------------------------- */
+
+.project-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  transition: 0.3s ease;
+  box-shadow: 0 8px 20px rgba(165, 140, 255, 0.15);
+  border: 1px solid #f0e7ff;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(165, 140, 255, 0.25);
+}
+
+.project-img {
+  width: 80px;
+  display: block;
+  margin: auto;
+  filter: drop-shadow(0 5px 10px rgba(200, 160, 255, 0.3));
+}
+
+
+
+/* ------------------------------------
+ SERVICES – Pastel Glass Cards
+------------------------------------- */
+
+.service-card {
+  background: linear-gradient(135deg, #ffeef7, #e9f3ff);
+  border-radius: 15px;
+  transition: 0.3s ease;
+  padding: 20px;
+  border: 1px solid #f4dfff;
+  box-shadow: 0 6px 18px rgba(200, 150, 255, 0.15);
+}
+
+.service-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(180, 140, 255, 0.3);
+}
+
+.service-icon {
+  width: 70px;
+  filter: drop-shadow(0 5px 10px rgba(140, 120, 255, 0.3));
+}
+
+
+
+/* ------------------------------------
+ EXPERIENCE – Pastel Timeline Box
+------------------------------------- */
+
+.experience-box {
+  background: #ffffff;
+  border-radius: 12px;
+  border-left: 4px solid #ae99ff;
+  padding: 15px;
+  box-shadow: 0 5px 20px rgba(180, 150, 255, 0.18);
+}
+
+
+
+/* ------------------------------------
+ CONTACT
+------------------------------------- */
+
+.contact-form input,
+.contact-form textarea {
+  border-radius: 8px;
+  border: 1px solid #e3d3ff;
+  background: #faf7ff;
+  padding: 10px;
+}
+
+.contact-form button {
+  font-size: 18px;
+  background: #b8a6ff;
+  color: white;
+  border-radius: 8px;
+  transition: 0.3s ease;
+  border: none;
+}
+
+.contact-form button:hover {
+  background: #9b87ff;
+}
+
+
+
+/* ------------------------------------
+ FOOTER – Pastel Blue
+------------------------------------- */
+
+.footer {
+  background: #cfd9ff;
+  color: #4b4b8c;
+  padding: 15px 0;
+  font-weight: 500;
+}
+
+.footer p {
+  margin: 0;
+}
